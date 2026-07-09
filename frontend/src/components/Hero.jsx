@@ -15,7 +15,6 @@ export default function Hero({ refs }) {
         <img src="/assets/hero-jalmahal.webp" alt="" className="hero-art" id="heroArt" ref={heroArtRef} />
         <div className="hero-gradient-overlay" />
         <canvas id="starsCanvas" className="stars-canvas" ref={starsCanvasRef} />
-        <div className="ripple-overlay" />
         <div className="particles" id="particles" ref={particlesRef} />
       </div>
 
