@@ -1,5 +1,4 @@
 import React, { forwardRef } from 'react';
-import Logo from "../../assets/logo.png"
 
 const Loader = forwardRef(({ markRef }, ref) => (
   <div className="loader" id="loader" ref={ref}>
@@ -7,7 +6,7 @@ const Loader = forwardRef(({ markRef }, ref) => (
       <img
         id="logoBars"
         aria-hidden="true"
-        src={Logo}
+        src="/assets/logo.png"
         alt=""
       />
     </div>

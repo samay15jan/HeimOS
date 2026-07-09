@@ -1,5 +1,4 @@
 import React from 'react';
-import Logo from '../../assets/logo.png'
 
 const VISUALIZER_BARS = 20;
 
@@ -50,7 +49,7 @@ export default function Hero({ refs }) {
           <img
             id="logoBars" ref={logoBarsRef}
             aria-hidden="true"
-            src={Logo}
+            src="/assets/logo.png"
             alt=""
             className="logo-image"
           />
